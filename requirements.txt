@@ -1,0 +1,34 @@
+# MNK2 assay & hit triage pipeline.
+#
+# Lower bounds, not pins: Streamlit Community Cloud resolves these against whichever
+# Python it is running, and hard pins are the usual cause of a failed Cloud build.
+# Verified locally on Python 3.15.2 with pandas 3.1.2, numpy 2.5.5, scipy 1.18.1,
+# matplotlib 3.11.2, rdkit 2026.09.3, scikit-learn 1.9.1, streamlit 1.68.0,
+# altair 6.4.0, reportlab 5.1.3.
+#
+# On Streamlit Cloud set the Python version to 3.11 or newer (Advanced settings).
+
+# --- core analysis (stages 1-5)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# --- cheminformatics (stages 0, 3, 5)
+rdkit>=2023.9
+
+# --- ChEMBL REST pull (stage 4)
+requests>=2.31
+
+# --- QSAR model (stage 5)
+scikit-learn>=1.3
+joblib>=1.3
+
+# --- dashboard (stage 6). altair ships with streamlit but app.py imports it
+#     directly, so it is declared rather than assumed.
+streamlit>=1.30
+altair>=5.0
+
+# --- PDF walkthrough (generate_documentation.py)
+reportlab>=4.0
+pillow>=10.0

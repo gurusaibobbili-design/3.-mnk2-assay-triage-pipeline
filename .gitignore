@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------------------
+# What this file is tuned for: a repo that Streamlit Community Cloud can clone
+# and serve IMMEDIATELY, without running the pipeline first.
+#
+# So the small demo outputs in results/ ARE committed (~1.4 MB total) - app.py
+# reads them on startup. The large regenerable artefacts are not.
+# ---------------------------------------------------------------------------
+
+# Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained model: qsar_mnk2_rf.joblib is ~48 MB, well over GitHub's comfortable
+# size and far over what Streamlit Cloud should be cloning. The dashboard does
+# not load it - it reads results/qsar_predictions.csv and qsar_metrics.csv.
+# Regenerate with:  .\.venv\Scripts\python qsar_model.py
+models/
+
+# ChEMBL raw API cache (~5.5 MB) and any plate files uploaded through the
+# dashboard. Both are re-downloadable or user data; fetch_chembl_bioactivity.py
+# re-pulls automatically if the cache is absent.
+data/
+
+# Job applications: CVs and cover letters, personal contact details.
+# Never belongs in a public repo.
+job-applications/
+
+# ---------------------------------------------------------------------------
+# DELIBERATELY NOT IGNORED - these make the deployed dashboard load instantly:
+#   plate_MNK2_*.csv   ~14 KB   simulated plate exports
+#   results/           ~1.4 MB  summary CSVs + 300 dpi figures
+#   docs/              ~1.5 MB  PDF walkthrough + architecture diagram
+# If you would rather keep the repo code-only, uncomment the three lines below
+# and accept that the Cloud app shows "run the pipeline first" until you do.
+# ---------------------------------------------------------------------------
+# plate_MNK2_*.csv
+# results/
+# docs/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

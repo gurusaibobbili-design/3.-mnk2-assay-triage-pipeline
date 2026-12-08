@@ -1,0 +1,3 @@
+Plate_ID,Source_File,Z_prime,QC_Verdict,Pos_n,Pos_Mean_RLU,Pos_SD_RLU,Pos_CV_pct,Neg_n,Neg_Mean_RLU,Neg_SD_RLU,Neg_CV_pct,Signal_to_Background
+PLT-MNK2-20261208-P1,plate_MNK2_P1.csv,0.8525,PASS - excellent assay,12,812745.0833,37282.0449,4.5872,12,11193.75,2125.9605,18.9924,72.607
+PLT-MNK2-20261208-P2,plate_MNK2_P2.csv,0.8629,PASS - excellent assay,12,814172.25,33946.418,4.1694,12,11574.5,2733.6876,23.6182,70.3419

@@ -1,0 +1,6 @@
+Compound,Role,Docking_Score_kcal_mol,Predicted_pIC50,Predicted_IC50_nM,Max_Tanimoto_to_Training,In_Applicability_Domain,In_Training_Set,Simulated_Assay_IC50_nM,Simulated_Assay_pIC50,Prediction_Error_log
+ZINC00785161,screening_hit,-6.899,6.655,221.6,0.28,False,False,3200.0,5.495,1.16
+ZINC00785156,screening_hit,-4.409,6.579,263.7,0.187,False,False,1800.0,5.745,0.834
+ZINC00785164,screening_hit,-3.18,6.636,231.0,0.211,False,False,400000.0,3.398,3.238
+MNK2-LEAD-01,designed_lead,-8.9,6.725,188.5,0.253,False,False,18.0,7.745,-1.02
+CGP57380,reference_inhibitor,-7.5,5.923,1194.8,1.0,True,True,1600.0,5.796,0.127

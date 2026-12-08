@@ -1,0 +1,19 @@
+# Normalise line endings for text, but never touch binaries.
+#
+# Without this, Git on Windows was flagging docs/MNK2_pipeline_documentation.pdf
+# for LF -> CRLF conversion, which corrupts a PDF on checkout.
+
+* text=auto
+
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.joblib binary
+*.pkl    binary
+*.xlsx   binary
+
+*.py   text eol=lf
+*.md   text eol=lf
+*.csv  text eol=lf
+*.txt  text eol=lf
